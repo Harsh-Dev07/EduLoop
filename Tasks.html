@@ -1,0 +1,132 @@
+<!-- tasks.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop - Assignments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="tasks">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">Student dashboard</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <button class="pill-btn icon-pill" type="button" aria-label="Quick action">
+            <span class="pill-icon">＋</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section">
+          <div class="section-head compact">
+            <h1 class="page-title">Assignments</h1>
+          </div>
+
+          <label class="search-bar">
+            <span class="search-ic">⌕</span>
+            <input type="text" placeholder="Search assignments" />
+          </label>
+
+          <div class="filter-line">
+            <button class="chip active" type="button">Filter</button>
+          </div>
+
+          <div class="stack-list">
+            <article class="task-card">
+              <div class="task-top">
+                <div>
+                  <h3>Algebra Practice Set</h3>
+                  <div class="task-sub">Mathematics</div>
+                </div>
+                <a href="#" class="cta-btn tiny">Open</a>
+              </div>
+              <div class="progress">
+                <span style="width:72%"></span>
+              </div>
+              <div class="task-bottom">
+                <span>Due in 2 days</span>
+                <span class="status">72% done</span>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-top">
+                <div>
+                  <h3>Essay Writing Draft</h3>
+                  <div class="task-sub">English</div>
+                </div>
+                <a href="#" class="cta-btn tiny">Open</a>
+              </div>
+              <div class="progress">
+                <span style="width:44%"></span>
+              </div>
+              <div class="task-bottom">
+                <span>Due tomorrow</span>
+                <span class="status">44% done</span>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-top">
+                <div>
+                  <h3>Science Revision Notes</h3>
+                  <div class="task-sub">Science</div>
+                </div>
+                <a href="#" class="cta-btn tiny">Open</a>
+              </div>
+              <div class="progress">
+                <span style="width:88%"></span>
+              </div>
+              <div class="task-bottom">
+                <span>Due Friday</span>
+                <span class="status">88% done</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item" href="teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

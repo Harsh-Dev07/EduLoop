@@ -1,0 +1,104 @@
+<!-- AiNotes.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop - AI Notes Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="notes">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">AI Assistant</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <a href="Notes.html" style="text-decoration:none;">
+            <button class="pill-btn icon-pill" type="button" aria-label="Back to Notes">
+              <span class="pill-icon">←</span>
+            </button>
+          </a>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section">
+          <div class="section-head compact">
+            <h1 class="page-title">Generate AI Notes</h1>
+          </div>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:14px; line-height:1.4;">
+            Type a topic, question, or keywords. Our AI will automatically structure detailed notes.
+          </p>
+
+          <div class="ai-input-area">
+            <textarea id="ai-prompt" placeholder="e.g. Explain Newton's Laws of Motion with examples..." rows="4"></textarea>
+            <div class="ai-actions">
+              <button id="btn-generate-ai" class="cta-btn">✨ Generate Notes</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skeleton loading, initially hidden -->
+        <section class="section ai-loading-container" id="ai-loading" style="display:none;">
+          <div class="ai-skeleton-line title"></div>
+          <div class="ai-skeleton-line text"></div>
+          <div class="ai-skeleton-line text"></div>
+          <div class="ai-skeleton-line text short"></div>
+          <br>
+          <div class="ai-skeleton-line text"></div>
+          <div class="ai-skeleton-line text"></div>
+        </section>
+
+        <!-- Results will be injected here -->
+        <section class="section" id="ai-result-section" style="display:none;">
+          <div class="ai-result-card" id="ai-result-content">
+            <!-- Content filled via JS -->
+          </div>
+          <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:14px;">
+            <button class="ghost-btn" id="btn-copy-ai">Copy</button>
+            <button class="cta-btn small" id="btn-save-ai">Save Note</button>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item" href="Teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="Notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="Tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="Profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

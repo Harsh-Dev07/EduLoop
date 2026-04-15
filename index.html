@@ -1,0 +1,161 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">Student dashboard</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <button class="pill-btn icon-pill" type="button" aria-label="Quick action">
+            <span class="pill-icon">＋</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section hero">
+          <div class="greeting">
+            <h1>Hey, Student! 👋</h1>
+            <p>Keep your learning on track today.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="shortcut-grid">
+            <a class="shortcut-card c1" href="teachers.html">
+              <span class="shortcut-ic">👩‍🏫</span>
+              <span class="shortcut-title">Find Teacher</span>
+            </a>
+            <a class="shortcut-card c2" href="notes.html">
+              <span class="shortcut-ic">📚</span>
+              <span class="shortcut-title">Browse Notes</span>
+            </a>
+            <a class="shortcut-card c3" href="tasks.html">
+              <span class="shortcut-ic">📝</span>
+              <span class="shortcut-title">Assignments</span>
+            </a>
+            <a class="shortcut-card c4" href="#">
+              <span class="shortcut-ic">👥</span>
+              <span class="shortcut-title">Study Groups</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2>Your Progress</h2>
+          </div>
+          <div class="stats-grid four">
+            <article class="mini-stat">
+              <span class="mini-stat-label">Points</span>
+              <strong>1,240</strong>
+            </article>
+            <article class="mini-stat">
+              <span class="mini-stat-label">Wallet</span>
+              <strong>₹860</strong>
+            </article>
+            <article class="mini-stat">
+              <span class="mini-stat-label">Sessions</span>
+              <strong>28</strong>
+            </article>
+            <article class="mini-stat">
+              <span class="mini-stat-label">Completed</span>
+              <strong>42</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2>Top Teachers</h2>
+          </div>
+
+          <div class="teacher-mini-list">
+            <article class="row-card">
+              <div class="avatar">AR</div>
+              <div class="row-main">
+                <div class="row-title">Aarav Sharma</div>
+                <div class="row-sub">Mathematics</div>
+              </div>
+              <div class="row-meta">4.9 ★</div>
+            </article>
+
+            <article class="row-card">
+              <div class="avatar">SP</div>
+              <div class="row-main">
+                <div class="row-title">Sneha Patel</div>
+                <div class="row-sub">English</div>
+              </div>
+              <div class="row-meta">4.8 ★</div>
+            </article>
+
+            <article class="row-card">
+              <div class="avatar">VK</div>
+              <div class="row-main">
+                <div class="row-title">Vikram Kumar</div>
+                <div class="row-sub">Science</div>
+              </div>
+              <div class="row-meta">4.9 ★</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <article class="promo-card">
+            <div class="promo-copy">
+              <div class="promo-title">Need help preparing fast?</div>
+              <div class="promo-sub">Get expert support and organized study material.</div>
+            </div>
+            <a href="teachers.html" class="cta-btn">Explore</a>
+          </article>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item" href="teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

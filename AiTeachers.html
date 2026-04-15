@@ -1,0 +1,101 @@
+<!-- AiTeachers.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop - AI Suggest Teachers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="teachers">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">AI Assistant</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <a href="Teachers.html" style="text-decoration:none;">
+            <button class="pill-btn icon-pill" type="button" aria-label="Back to Teachers">
+              <span class="pill-icon">←</span>
+            </button>
+          </a>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section">
+          <div class="section-head compact">
+            <h1 class="page-title">Suggest Teachers</h1>
+          </div>
+          <p style="font-size:13px; color:var(--muted); margin-bottom:14px; line-height:1.4;">
+            Tell us what you want to learn, your skill level, and preferences. We'll find the perfect match.
+          </p>
+
+          <div class="ai-input-area">
+            <textarea id="ai-teacher-prompt" placeholder="e.g. I want an experienced Python programming teacher who is beginner-friendly..." rows="4"></textarea>
+            <div class="ai-actions">
+              <button id="btn-generate-ai-teacher" class="cta-btn">✨ Find Teachers</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skeleton loading, initially hidden -->
+        <section class="section ai-loading-container stack-list" id="ai-teacher-loading" style="display:none;">
+          <div class="teacher-card">
+             <div class="ai-skeleton-line title" style="margin-bottom:10px;"></div>
+             <div class="ai-skeleton-line text"></div>
+             <div class="ai-skeleton-line text short"></div>
+          </div>
+          <div class="teacher-card">
+             <div class="ai-skeleton-line title" style="margin-bottom:10px;"></div>
+             <div class="ai-skeleton-line text"></div>
+             <div class="ai-skeleton-line text short"></div>
+          </div>
+        </section>
+
+        <!-- Results will be injected here -->
+        <section class="section stack-list" id="ai-teacher-result-section" style="display:none;">
+            <!-- Content filled via JS -->
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item active" href="Teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="Notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="Tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="Profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

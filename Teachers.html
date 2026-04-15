@@ -1,0 +1,135 @@
+<!-- teachers.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop - Find Teachers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="teachers">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">Student dashboard</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <button class="pill-btn icon-pill" type="button" aria-label="Quick action">
+            <span class="pill-icon">＋</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section">
+          <div class="section-head compact">
+            <h1 class="page-title">Find Teachers</h1>
+          </div>
+
+          <label class="search-bar">
+            <span class="search-ic">⌕</span>
+            <input type="text" placeholder="Search teachers" />
+          </label>
+
+          <div class="chip-row" style="justify-content: space-between;">
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <button class="chip active" type="button">All</button>
+              <button class="chip" type="button">Math</button>
+              <button class="chip" type="button">Science</button>
+              <button class="chip" type="button">English</button>
+            </div>
+            <a href="AiTeachers.html" class="cta-btn small">✨ AI Suggest Teachers</a>
+          </div>
+
+          <div class="stack-list">
+            <article class="teacher-card">
+              <div class="teacher-top">
+                <div class="avatar big">AR</div>
+                <div class="teacher-main">
+                  <h3>Aarav Sharma</h3>
+                  <div class="teacher-sub">Mathematics Tutor</div>
+                </div>
+                <div class="rating">4.9 ★</div>
+              </div>
+              <div class="teacher-meta">₹250 / hour · 120 sessions · Fast replies</div>
+              <div class="teacher-bottom">
+                <div class="price">From ₹250</div>
+                <a href="#" class="cta-btn small">Book</a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-top">
+                <div class="avatar big">SP</div>
+                <div class="teacher-main">
+                  <h3>Sneha Patel</h3>
+                  <div class="teacher-sub">English Mentor</div>
+                </div>
+                <div class="rating">4.8 ★</div>
+              </div>
+              <div class="teacher-meta">₹220 / hour · 98 sessions · Notes included</div>
+              <div class="teacher-bottom">
+                <div class="price">From ₹220</div>
+                <a href="#" class="cta-btn small">Book</a>
+              </div>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-top">
+                <div class="avatar big">VK</div>
+                <div class="teacher-main">
+                  <h3>Vikram Kumar</h3>
+                  <div class="teacher-sub">Science Expert</div>
+                </div>
+                <div class="rating">4.9 ★</div>
+              </div>
+              <div class="teacher-meta">₹300 / hour · 150 sessions · Doubt support</div>
+              <div class="teacher-bottom">
+                <div class="price">From ₹300</div>
+                <a href="#" class="cta-btn small">Book</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item" href="teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

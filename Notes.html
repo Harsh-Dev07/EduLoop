@@ -1,0 +1,124 @@
+<!-- notes.html -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoop - Notes Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="notes">
+  <div class="stage">
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <div>
+            <div class="brand-name">EduLoop</div>
+            <div class="brand-sub">Student dashboard</div>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="pill-btn theme-toggle" type="button" aria-label="Switch theme" data-theme-toggle>
+            <span class="pill-icon">☼</span>
+            <span class="pill-text">Theme</span>
+          </button>
+          <button class="pill-btn icon-pill" type="button" aria-label="Quick action">
+            <span class="pill-icon">＋</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content scroll-area">
+        <section class="section">
+          <div class="section-head compact">
+            <h1 class="page-title">Notes Market</h1>
+          </div>
+
+          <label class="search-bar">
+            <span class="search-ic">⌕</span>
+            <input type="text" placeholder="Search notes" />
+          </label>
+
+          <div class="filter-line" style="justify-content: space-between;">
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <button class="chip active" type="button">Sort</button>
+              <button class="chip" type="button">New</button>
+            </div>
+            <a href="AiNotes.html" class="cta-btn small">✨ AI Notes</a>
+          </div>
+
+          <div class="stack-list">
+            <article class="note-card">
+              <div class="note-icon n1">∞</div>
+              <div class="note-main">
+                <h3>Math Formula Sheet</h3>
+                <div class="note-sub">Mathematics · 24 pages</div>
+                <div class="note-meta">Updated today · 4.9 rating</div>
+              </div>
+              <div class="note-side">
+                <div class="badge">Free</div>
+                <a href="#" class="cta-btn tiny">Open</a>
+              </div>
+            </article>
+
+            <article class="note-card">
+              <div class="note-icon n2">✦</div>
+              <div class="note-main">
+                <h3>English Essay Pack</h3>
+                <div class="note-sub">English · 18 pages</div>
+                <div class="note-meta">Popular this week · 4.8 rating</div>
+              </div>
+              <div class="note-side">
+                <div class="badge paid">₹60</div>
+                <a href="#" class="cta-btn tiny">Buy</a>
+              </div>
+            </article>
+
+            <article class="note-card">
+              <div class="note-icon n3">◫</div>
+              <div class="note-main">
+                <h3>Science Quick Revision</h3>
+                <div class="note-sub">Science · 32 pages</div>
+                <div class="note-meta">Clean summary · 4.9 rating</div>
+              </div>
+              <div class="note-side">
+                <div class="badge paid">₹75</div>
+                <a href="#" class="cta-btn tiny">Buy</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Primary">
+        <a class="nav-item" href="index.html" data-nav="home">
+          <span class="nav-ic">⌂</span>
+          <span class="nav-txt">Home</span>
+        </a>
+        <a class="nav-item" href="teachers.html" data-nav="teachers">
+          <span class="nav-ic">≋</span>
+          <span class="nav-txt">Teachers</span>
+        </a>
+        <a class="nav-item" href="notes.html" data-nav="notes">
+          <span class="nav-ic">▣</span>
+          <span class="nav-txt">Notes</span>
+        </a>
+        <a class="nav-item" href="tasks.html" data-nav="tasks">
+          <span class="nav-ic">✓</span>
+          <span class="nav-txt">Tasks</span>
+        </a>
+        <a class="nav-item" href="profile.html" data-nav="profile">
+          <span class="nav-ic">◉</span>
+          <span class="nav-txt">Profile</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
